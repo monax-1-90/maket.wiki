@@ -1,0 +1,1 @@
+http://www.simplecoding.org/google-maps-jquery-pozicionirovanie-karty.html
